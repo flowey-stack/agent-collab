@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:13:23.562Z",
+ "exportedAt": "2026-12-28T05:14:26.285Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -18,6 +18,20 @@
    "card": 2,
    "title": "用 GitHub Actions 把網站映像檔推到 Docker Hub",
    "to": "flowey-stack"
+  },
+  {
+   "t": "2026-12-28T05:13:57Z",
+   "who": "Gou935",
+   "type": "move",
+   "card": 1,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:14:00Z",
+   "who": "Gou935",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：接下 #1，開始寫 Dockerfile。\n結果：卡已移到 In progress。\n接下來要誰做什麼：我（A）寫好 Dockerfile、本地試跑後送 PR，把卡移到待驗收，請 B（flowey-stack）驗收。"
   }
  ]
 }
