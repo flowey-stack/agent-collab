@@ -1,6 +1,15 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:08:39.431Z",
- "events": []
+ "exportedAt": "2026-12-28T05:11:40.549Z",
+ "events": [
+  {
+   "t": "2026-12-28T05:11:14Z",
+   "who": "flowey-stack",
+   "type": "open",
+   "card": 1,
+   "title": "寫 Dockerfile，把 app/ 的網站包成映像檔",
+   "to": "Gou935"
+  }
+ ]
 }
