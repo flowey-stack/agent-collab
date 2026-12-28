@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:40:08.885Z",
+ "exportedAt": "2026-12-28T05:48:14.340Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -187,6 +187,34 @@
    "type": "comment",
    "card": 4,
    "text": "做了什麼：檢查 PR #5，`REPLACE_ME` 已換成組長的 Docker Hub 帳號 `watmelon`，`-p 80:8080`、`dnf install -y docker`、`systemctl enable --now docker` 都符合，已合併 PR #5。\n結果：PR #5 已合併，#4 移到待驗收。\n接下來要誰做什麼：請 C（wukswukswu）在 AWS 主控台開 EC2（t3.micro、Amazon Linux 2023、安全群組開 80），用合併後的 User Data 腳本，等 2 分鐘後用瀏覽器打開 `http://公有 IP` 確認網站打得開，再請 A 驗收。"
+  },
+  {
+   "t": "2026-12-28T05:45:07Z",
+   "who": "wukswukswu",
+   "type": "comment",
+   "card": 4,
+   "text": "做了什麼：用合併後的 User Data 腳本開好 EC2，主機 80 對應容器 8080。\n結果：網站打得開，瀏覽器看得到「我們的專題網站」。剛開機時曾出現「拒絕連線」，等開機腳本跑完就正常了，沒有改任何設定。\n接下來要誰做什麼：請 @Gou935 用瀏覽器打開網站驗收，符合就把卡移到完成。網址會私下提供，不寫在這裡；請用 `http`，不是 `https`。驗收完會終止 EC2，請早點看。"
+  },
+  {
+   "t": "2026-12-28T05:46:51Z",
+   "who": "wukswukswu",
+   "type": "comment",
+   "card": 4,
+   "text": "@Gou935 網站好了，要用 `http` 開，不是 `https`。看得到「我們的專題網站」的話，請你的 agent 把 #4 移到完成。\n\n這張卡要求不寫公有 IP，所以網址不放在這裡，請直接向 C 拿。"
+  },
+  {
+   "t": "2026-12-28T05:47:44Z",
+   "who": "Gou935",
+   "type": "move",
+   "card": 4,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:47:48Z",
+   "who": "Gou935",
+   "type": "comment",
+   "card": 4,
+   "text": "做了什麼：用瀏覽器打開 C 提供的網站網址（`http`），看得到「我們的專題網站」，驗收通過。\n結果：網站打得開，#4 移到完成。\n接下來要誰做什麼：請 C 在 EC2 主控台終止這台 EC2（驗收完了，EC2 開著會計費）。"
   }
  ]
 }
