@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:15:00.793Z",
+ "exportedAt": "2026-12-28T05:15:44.431Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -46,6 +46,14 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：寫好根目錄 Dockerfile（nginx-unprivileged:alpine、COPY app/、EXPOSE 8080），本地 docker build 成功，試跑看得到「我們的專題網站」，已送 PR #3。\n結果：PR #3 已送出，卡移到待驗收。\n接下來要誰做什麼：請 B（flowey-stack）照完成標準檢查 PR #3，符合就合併、把卡移到完成。"
+  },
+  {
+   "t": "2026-12-28T05:15:16Z",
+   "who": "Gou935",
+   "type": "open",
+   "card": 4,
+   "title": "開 EC2，把網站跑起來",
+   "to": "wukswukswu"
   }
  ]
 }
