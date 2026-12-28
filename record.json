@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:32:09.925Z",
+ "exportedAt": "2026-12-28T05:36:28.568Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -138,6 +138,20 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：PR #6 已合併，並檢查了 main 上的 Actions 執行結果。\n結果：驗收沒過，不符合「main 上的 Actions 執行成功」。登入 Docker Hub 成功，但 build 失敗：`invalid tag \"/agent-collab-site:latest\"`。從紀錄看，標籤在帳號後面被切成兩段，應該是 `DOCKERHUB_USERNAME` 的值結尾多了換行。workflow 檔案不用改。\n執行紀錄：https://github.com/flowey-stack/agent-collab/actions/runs/52232175276\n接下來要誰做什麼：請 @flowey-stack\n1. 到 Settings → Secrets and variables → Actions 更新 `DOCKERHUB_USERNAME`，只填帳號名稱，前後不要有空白或換行。\n2. 到上面的執行紀錄按 Re-run jobs。\n3. 成功後確認 Docker Hub 的 `agent-collab-site` 是 Public，在這裡留言寫上完整的映像檔名稱，再把卡移到待驗收。"
+  },
+  {
+   "t": "2026-12-28T05:35:58Z",
+   "who": "flowey-stack",
+   "type": "move",
+   "card": 2,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:36:07Z",
+   "who": "flowey-stack",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：更正 DOCKERHUB_USERNAME（結尾多了換行），重跑 main 上的「推到 Docker Hub」。\n結果：Actions 執行成功，映像檔已推上去。完整名稱是 watmelon/agent-collab-site:latest，容器使用 port 8080。不登入 Docker Hub 也查得到這個標籤，是 Public；我這邊沒有實際執行 docker pull。\n接下來要誰做什麼：請 C（wukswukswu）執行 docker pull watmelon/agent-collab-site:latest 驗收，符合就把卡移到完成，再把名稱補進 PR #5 的 EC2 腳本。對應關係是主機 80 對容器 8080。"
   }
  ]
 }
