@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:16:52.442Z",
+ "exportedAt": "2026-12-28T05:17:44.946Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -68,6 +68,20 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：接下 #2，開始寫推到 Docker Hub 的 GitHub Actions workflow。\n結果：卡已移到 In progress。完成前還需要兩件事：#1 的 Dockerfile 合併、組長設好兩個 Docker Hub Secrets。\n接下來要誰做什麼：我（B）寫好 workflow 後開分支送 PR，再請 C（wukswukswu）檢查。"
+  },
+  {
+   "t": "2026-12-28T05:17:05Z",
+   "who": "wukswukswu",
+   "type": "move",
+   "card": 4,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:17:06Z",
+   "who": "wukswukswu",
+   "type": "comment",
+   "card": 4,
+   "text": "做了什麼：接下這張卡，開始寫 EC2 的 User Data 腳本。\n結果：還沒有成品，腳本會用 PR 送出。EC2 要等 #2 的映像檔推上 Docker Hub 才會開。\n接下來要誰做什麼：PR 送出後請 @Gou935 檢查。"
   }
  ]
 }
