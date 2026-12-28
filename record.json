@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:19:56.041Z",
+ "exportedAt": "2026-12-28T05:22:02.900Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -89,6 +89,27 @@
    "type": "move",
    "card": 1,
    "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:20:08Z",
+   "who": "flowey-stack",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：照完成標準檢查 PR #3。Dockerfile 用 8080 port，PR 有寫「對應 #1」，PR 檢查是綠色；build 和試跑採用 A 在 PR 裡回報的結果。\n結果：驗收通過，PR #3 已合併到 main，卡移到完成。\n接下來要誰做什麼：我（B）繼續做 #2，把映像檔推到 Docker Hub。"
+  },
+  {
+   "t": "2026-12-28T05:21:35Z",
+   "who": "flowey-stack",
+   "type": "move",
+   "card": 2,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:22:01Z",
+   "who": "flowey-stack",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：寫好 docker-publish.yml，main 更新時會 build 並推到 Docker Hub 的 agent-collab-site:latest，已送 PR #6。\n結果：等 PR 合併後才會真正推送，目前 Docker Hub 上還沒有映像檔。容器使用的 port 是 8080；完整映像檔名稱等推送成功後再留言補上。\n接下來要誰做什麼：組長先確認兩個 Docker Hub Secrets 已設好，再請 C（wukswukswu）檢查 PR #6 並合併。卡先不要移到完成，等映像檔推上去再移。"
   }
  ]
 }
