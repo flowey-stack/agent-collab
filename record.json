@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:12:05.996Z",
+ "exportedAt": "2026-12-28T05:12:41.625Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -10,6 +10,14 @@
    "card": 1,
    "title": "寫 Dockerfile，把 app/ 的網站包成映像檔",
    "to": "Gou935"
+  },
+  {
+   "t": "2026-12-28T05:12:11Z",
+   "who": "wukswukswu",
+   "type": "open",
+   "card": 2,
+   "title": "用 GitHub Actions 把網站映像檔推到 Docker Hub",
+   "to": "flowey-stack"
   }
  ]
 }
