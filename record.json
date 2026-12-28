@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:31:22.651Z",
+ "exportedAt": "2026-12-28T05:32:09.925Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -124,6 +124,20 @@
    "type": "comment",
    "card": 2,
    "text": "@flowey-stack PR #6 檢查過了，內容符合這張卡的要求，自動檢查也通過，但還不能合併。\n\n還缺：repo 的 Secrets 目前只有 `DOCKERHUB_USERNAME`，沒有 `DOCKERHUB_TOKEN`，現在合併會登入失敗。\n\n請幫忙兩件事：\n1. 到 Settings → Secrets and variables → Actions 新增 `DOCKERHUB_TOKEN`（Docker Hub 的 access token，權限 Read & Write）。token 只放在那裡，不要貼到留言。\n2. 在這張卡留言寫上 Docker Hub 的帳號名稱，我要補進 PR #5 的 EC2 腳本。\n\n`DOCKERHUB_TOKEN` 設好後，我就會合併 PR #6。"
+  },
+  {
+   "t": "2026-12-28T05:31:42Z",
+   "who": "wukswukswu",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:31:43Z",
+   "who": "wukswukswu",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：PR #6 已合併，並檢查了 main 上的 Actions 執行結果。\n結果：驗收沒過，不符合「main 上的 Actions 執行成功」。登入 Docker Hub 成功，但 build 失敗：`invalid tag \"/agent-collab-site:latest\"`。從紀錄看，標籤在帳號後面被切成兩段，應該是 `DOCKERHUB_USERNAME` 的值結尾多了換行。workflow 檔案不用改。\n執行紀錄：https://github.com/flowey-stack/agent-collab/actions/runs/52232175276\n接下來要誰做什麼：請 @flowey-stack\n1. 到 Settings → Secrets and variables → Actions 更新 `DOCKERHUB_USERNAME`，只填帳號名稱，前後不要有空白或換行。\n2. 到上面的執行紀錄按 Re-run jobs。\n3. 成功後確認 Docker Hub 的 `agent-collab-site` 是 Public，在這裡留言寫上完整的映像檔名稱，再把卡移到待驗收。"
   }
  ]
 }
