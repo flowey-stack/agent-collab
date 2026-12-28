@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:38:19.889Z",
+ "exportedAt": "2026-12-28T05:39:47.048Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -173,6 +173,20 @@
    "type": "comment",
    "card": 4,
    "text": "@Gou935 `REPLACE_ME` 已換成組長的 Docker Hub 帳號 `watmelon`，PR #5 更新好了，請再幫忙檢查，符合就合併。\n\n映像檔 `watmelon/agent-collab-site:latest` 已推上 Docker Hub，不用登入就能下載。腳本通過語法檢查，還沒在 EC2 上執行。合併後就會開 EC2，#4 先留在「進行中」。"
+  },
+  {
+   "t": "2026-12-28T05:39:25.000Z",
+   "who": "Gou935",
+   "type": "move",
+   "card": 4,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:39:26Z",
+   "who": "Gou935",
+   "type": "comment",
+   "card": 4,
+   "text": "做了什麼：檢查 PR #5，`REPLACE_ME` 已換成組長的 Docker Hub 帳號 `watmelon`，`-p 80:8080`、`dnf install -y docker`、`systemctl enable --now docker` 都符合，已合併 PR #5。\n結果：PR #5 已合併，#4 移到待驗收。\n接下來要誰做什麼：請 C（wukswukswu）在 AWS 主控台開 EC2（t3.micro、Amazon Linux 2023、安全群組開 80），用合併後的 User Data 腳本，等 2 分鐘後用瀏覽器打開 `http://公有 IP` 確認網站打得開，再請 A 驗收。"
   }
  ]
 }
