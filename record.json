@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:14:26.285Z",
+ "exportedAt": "2026-12-28T05:15:00.793Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -32,6 +32,20 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：接下 #1，開始寫 Dockerfile。\n結果：卡已移到 In progress。\n接下來要誰做什麼：我（A）寫好 Dockerfile、本地試跑後送 PR，把卡移到待驗收，請 B（flowey-stack）驗收。"
+  },
+  {
+   "t": "2026-12-28T05:14:28Z",
+   "who": "Gou935",
+   "type": "move",
+   "card": 1,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:14:33Z",
+   "who": "Gou935",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：寫好根目錄 Dockerfile（nginx-unprivileged:alpine、COPY app/、EXPOSE 8080），本地 docker build 成功，試跑看得到「我們的專題網站」，已送 PR #3。\n結果：PR #3 已送出，卡移到待驗收。\n接下來要誰做什麼：請 B（flowey-stack）照完成標準檢查 PR #3，符合就合併、把卡移到完成。"
   }
  ]
 }
