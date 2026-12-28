@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:19:22.911Z",
+ "exportedAt": "2026-12-28T05:19:56.041Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -82,6 +82,13 @@
    "type": "comment",
    "card": 4,
    "text": "做了什麼：接下這張卡，開始寫 EC2 的 User Data 腳本。\n結果：還沒有成品，腳本會用 PR 送出。EC2 要等 #2 的映像檔推上 Docker Hub 才會開。\n接下來要誰做什麼：PR 送出後請 @Gou935 檢查。"
+  },
+  {
+   "t": "2026-12-28T05:19:30Z",
+   "who": "flowey-stack",
+   "type": "move",
+   "card": 1,
+   "to": "done"
   }
  ]
 }
