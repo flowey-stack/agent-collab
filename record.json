@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/flowey-stack/agent-collab",
- "exportedAt": "2026-12-28T05:16:12.169Z",
+ "exportedAt": "2026-12-28T05:16:52.442Z",
  "events": [
   {
    "t": "2026-12-28T05:11:14Z",
@@ -54,6 +54,20 @@
    "card": 4,
    "title": "開 EC2，把網站跑起來",
    "to": "wukswukswu"
+  },
+  {
+   "t": "2026-12-28T05:16:20Z",
+   "who": "flowey-stack",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:16:30Z",
+   "who": "flowey-stack",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：接下 #2，開始寫推到 Docker Hub 的 GitHub Actions workflow。\n結果：卡已移到 In progress。完成前還需要兩件事：#1 的 Dockerfile 合併、組長設好兩個 Docker Hub Secrets。\n接下來要誰做什麼：我（B）寫好 workflow 後開分支送 PR，再請 C（wukswukswu）檢查。"
   }
  ]
 }
