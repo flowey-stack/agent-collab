@@ -4,8 +4,8 @@
 # 執行紀錄在 EC2 的 /var/log/cloud-init-output.log
 set -euxo pipefail
 
-# 合併前要換成組長的 Docker Hub 帳號（只填帳號名稱，不要填密碼或 token）
-DOCKERHUB_USER="REPLACE_ME"
+# 組長的 Docker Hub 帳號（只填帳號名稱，不要填密碼或 token）
+DOCKERHUB_USER="watmelon"
 
 dnf install -y docker
 systemctl enable --now docker
